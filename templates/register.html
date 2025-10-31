@@ -1,0 +1,20 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>Ro‘yxatdan o‘tish | BookNest</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+<div class="form-box">
+    <h2>Ro‘yxatdan o‘tish</h2>
+    <form method="POST">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit" class="btn">Yuborish</button>
+    </form>
+    <p>Hisobingiz bormi? <a href="/user/login/">Kirish</a></p>
+</div>
+</body>
+</html>
